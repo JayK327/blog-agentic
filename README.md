@@ -59,7 +59,7 @@ BlogAgentic/
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/JayK327/blog-agentic
    cd BlogAgentic
    ```
 
